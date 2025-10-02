@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyTitle>osu.Game.Rulesets.Typing</AssemblyTitle>
+    <AssemblyDescription>Rhythm typing ruleset for osu!</AssemblyDescription>
+    <RootNamespace>osu.Game.Rulesets.Typing</RootNamespace>
+    <AssemblyName>osu.Game.Rulesets.Typing</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\osu.Game\osu.Game.csproj" />
+  </ItemGroup>
+
+</Project>
